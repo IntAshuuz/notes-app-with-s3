@@ -1,0 +1,18 @@
+# Java / Maven
+/target/
+*.log
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+
+# Node
+/frontend/node_modules/
+/node_modules/
+
+# Environment
+.env
